@@ -108,7 +108,8 @@ namespace ATech.Ring.Vsix
                 var cts = new CancellationTokenSource(TimeSpan.FromSeconds(maxStartupSeconds));
                 try
                 {
-                    if (await p.WaitForExitAsync(cts.Token) != 0)
+                    await p.WaitForExitAsync(cts.Token);
+                    if (p.ExitCode != 0)
                     {
                         _writeLog($"ring server failed to start. Exit code: {p.ExitCode}");
                     }
