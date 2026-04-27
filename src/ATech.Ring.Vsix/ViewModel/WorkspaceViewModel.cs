@@ -11,10 +11,10 @@ using System;
 using System.ComponentModel;
 using System.Runtime.CompilerServices;
 using System.Windows;
+using WorkspaceState = Queil.Ring.Protocol.Events.WorkspaceState;
 using S = ATech.Ring.Vsix.StateMachines.Workspace.WorkspaceState;
 using T = ATech.Ring.Vsix.StateMachines.Workspace.WorkspaceTrigger;
 using Task = System.Threading.Tasks.Task;
-using WorkspaceState = ATech.Ring.Protocol.Events.WorkspaceState;
 
 namespace ATech.Ring.Vsix.ViewModel
 {

@@ -1,5 +1,6 @@
 ﻿using ATech.Ring.Vsix.StateMachines.Solution;
 using ATech.Ring.Vsix.StateMachines.Workspace;
+using WorkspaceState = ATech.Ring.Vsix.StateMachines.Workspace.WorkspaceState;
 
 namespace ATech.Ring.Vsix.ViewModel
 {

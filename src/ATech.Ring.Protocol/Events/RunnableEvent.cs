@@ -1,4 +1,6 @@
-﻿namespace ATech.Ring.Protocol.Events
+﻿using Queil.Ring.Protocol;
+
+namespace ATech.Ring.Protocol.Events
 {
     public abstract class RunnableEvent : IRingEvent, IRunnableIds
     {

@@ -1,4 +1,5 @@
 ﻿using ATech.Ring.Protocol.Events;
+using Queil.Ring.Protocol;
 using System;
 using System.Net.WebSockets;
 using System.Runtime.InteropServices;

@@ -3,7 +3,7 @@
     <TargetFramework>net8.0-windows</TargetFramework>
     <UseWPF>true</UseWPF>
     <RootNamespace>ATech.Ring.Vsix</RootNamespace>
-    <AssemblyName>ATech.Ring.Vsix17</AssemblyName>
+    <AssemblyName>ATech.Ring.Vsix</AssemblyName>
     <AssemblyVersion>4.0.0.0</AssemblyVersion>
     <FileVersion>4.0.0.0</FileVersion>
     <Company>Account Technologies Software</Company>
@@ -12,6 +12,7 @@
     <LangVersion>12.0</LangVersion>
     <VssdkCompatibleExtension>true</VssdkCompatibleExtension>
     <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <NoWarn>$(NoWarn);NU1701;NU1702;NETSDK1188</NoWarn>
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
@@ -27,6 +28,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\ATech.Ring.StrongNamed\ATech.Ring.StrongNamed.csproj" />
+    <ProjectReference Include="..\ATech.Ring.Protocol\ATech.Ring.Protocol.csproj" />
   </ItemGroup>
+
 </Project>
