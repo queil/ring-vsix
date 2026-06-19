@@ -1,5 +1,6 @@
 ﻿using Newtonsoft.Json;
 using Newtonsoft.Json.Converters;
+using Queil.Ring.Protocol;
 
 namespace ATech.Ring.Protocol.Events
 {

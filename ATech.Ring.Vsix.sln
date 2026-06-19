@@ -7,9 +7,7 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{B3AD4F51-19C
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ATech.Ring.Protocol", "src\ATech.Ring.Protocol\ATech.Ring.Protocol.csproj", "{0D270400-9FBC-41EA-9763-DC22CB9479D5}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ATech.Ring.StrongNamed", "src\ATech.Ring.StrongNamed\ATech.Ring.StrongNamed.csproj", "{3CD7E84D-9170-492E-9C14-066A5FE01F22}"
-EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ATech.Ring.Vsix17", "src\ATech.Ring.Vsix17\ATech.Ring.Vsix17.csproj", "{D1972B4C-FB1E-4294-ACE1-E82EA130264E}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ATech.Ring.Vsix", "src\ATech.Ring.Vsix\ATech.Ring.Vsix.csproj", "{D1972B4C-FB1E-4294-ACE1-E82EA130264E}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -24,10 +22,6 @@ Global
 		{0D270400-9FBC-41EA-9763-DC22CB9479D5}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{0D270400-9FBC-41EA-9763-DC22CB9479D5}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{0D270400-9FBC-41EA-9763-DC22CB9479D5}.Release|Any CPU.Build.0 = Release|Any CPU
-		{3CD7E84D-9170-492E-9C14-066A5FE01F22}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{3CD7E84D-9170-492E-9C14-066A5FE01F22}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{3CD7E84D-9170-492E-9C14-066A5FE01F22}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{3CD7E84D-9170-492E-9C14-066A5FE01F22}.Release|Any CPU.Build.0 = Release|Any CPU
 		{D1972B4C-FB1E-4294-ACE1-E82EA130264E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{D1972B4C-FB1E-4294-ACE1-E82EA130264E}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{D1972B4C-FB1E-4294-ACE1-E82EA130264E}.Release|Any CPU.ActiveCfg = Release|Any CPU
@@ -35,7 +29,6 @@ Global
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{0D270400-9FBC-41EA-9763-DC22CB9479D5} = {B3AD4F51-19C5-44D6-98FD-57513E34C037}
-		{3CD7E84D-9170-492E-9C14-066A5FE01F22} = {B3AD4F51-19C5-44D6-98FD-57513E34C037}
 		{D1972B4C-FB1E-4294-ACE1-E82EA130264E} = {B3AD4F51-19C5-44D6-98FD-57513E34C037}
 	EndGlobalSection
 EndGlobal

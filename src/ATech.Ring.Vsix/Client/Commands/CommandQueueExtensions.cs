@@ -12,7 +12,6 @@ namespace ATech.Ring.Vsix.Client.Commands
             => q.Enqueue(new RunnableExclude { UniqueId = r.UniqueId });
 
         public static void AllRunnablesUp(this ISender<IRingCommand> q) => q.Enqueue(new AllRunnablesUp());
-        public static void AllRunnablesDown(this ISender<IRingCommand> q) => q.Enqueue(new AllRunnablesDown());
         public static void LoadWorkspace(this ISender<IRingCommand> q, string fullPath) => q.Enqueue(new LoadWorkspace {FullPath = fullPath});
         public static void RequestWorkspaceInfo(this ISender<IRingCommand> q) => q.Enqueue(new RequestWorkspaceInfo());
         public static void UnloadWorkspace(this ISender<IRingCommand> q) => q.Enqueue(new UnloadWorkspace());

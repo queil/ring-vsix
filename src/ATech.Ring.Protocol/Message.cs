@@ -1,43 +1,11 @@
-﻿using ATech.Ring.Protocol.Events;
+using ATech.Ring.Protocol.Events;
+using Queil.Ring.Protocol;
 using System;
 using System.Text;
 using Newtonsoft.Json;
 
 namespace ATech.Ring.Protocol
 {
-    public enum M : byte
-    {
-        DISCONNECTED = 0,
-        LOAD = 62,
-        UNLOAD = 60,
-        START = 35,
-        STOP = 36,
-        TERMINATE = 81,
-        RUNNABLE_INCLUDE = 43,
-        INCLUDE_ALL = 44,
-        RUNNABLE_EXCLUDE = 45,
-        EXCLUDE_ALL = 46,
-        ACK = 58,
-        PING = 2,
-        WORKSPACE_INFO_RQ = 63,
-        RUNNABLE_INITIATED = 11,
-        RUNNABLE_STARTED = 12,
-        RUNNABLE_STOPPED = 13,
-        RUNNABLE_HEALTH_CHECK = 14,
-        RUNNABLE_HEALTHY = 15,
-        RUNNABLE_UNRECOVERABLE = 16,
-        RUNNABLE_RECOVERING = 17,
-        RUNNABLE_DESTROYED = 18,
-
-        WORKSPACE_DEGRADED = 19,
-        WORKSPACE_HEALTHY = 20,
-        WORKSPACE_STOPPED = 21,
-        WORKSPACE_INFO_PUBLISH = 26,
-        SERVER_IDLE = 22,
-        SERVER_LOADED = 23,
-        SERVER_RUNNING = 24
-    }
-
     public interface IAsMessage
     {
         Message AsMessage();
